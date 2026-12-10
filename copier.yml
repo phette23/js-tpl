@@ -8,7 +8,7 @@ project_slug:
 # https://copier.readthedocs.io/en/stable/configuring/#tasks
 _tasks:
     # uv dependencies
-    - "pnpm add --dev eslint globals"
+    - "pnpm install -D eslint @eslint/js globals"
     # initialize, but no initial commit, which requires interactive unlocking of my GPG key
     # only run this on initial copy and not on updating the template
     - command: "git init"

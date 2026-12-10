@@ -1,6 +1,6 @@
 # Phette23's JavaScript Template
 
-I write many small CLI tools & perform the same handful of setup steps for every project. This template automates those. See also: [Phette23's Python Template](https://github.com/phette23/python-tpl)
+I write many small CLI tools & perform the same handful of setup steps for every project. This template automates those. See also: [Phette23's Python Template](https://github.com/phette23/python-tpl).
 
 A [Copier](https://copier.readthedocs.io/) template for Node/JS projects. Includes:
 
