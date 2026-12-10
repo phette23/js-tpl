@@ -1,0 +1,17 @@
+_subdirectory: template
+
+project_slug:
+    type: str
+    help: What is your project slug? This will be the src/ dir name.
+
+# Scripts
+# https://copier.readthedocs.io/en/stable/configuring/#tasks
+_tasks:
+    # uv dependencies
+    - "pnpm add --dev eslint globals"
+    # initialize, but no initial commit, which requires interactive unlocking of my GPG key
+    # only run this on initial copy and not on updating the template
+    - command: "git init"
+      when: "{{ _copier_operation == 'copy' }}"
+    - command: "mise trust"
+      when: "{{ _copier_operation == 'copy' }}"

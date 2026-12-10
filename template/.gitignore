@@ -1,0 +1,12 @@
+.env
+.venv
+data/*
+!data/.keep
+
+# node, tools, caches
+node_modules/
+.npm
+.pnpm-store
+.eslintcache
+.stylelintcache
+.node_repl_history

@@ -1,0 +1,15 @@
+{
+  "name": "{{project_slug}}",
+  "description": "",
+  "version": "0.1.0",
+  "author": "phette23 <phette23@gmail.com> (https://phette.net/)",
+  "type": "module",
+  "scripts": {
+    "{{project_slug}}": "node --env-file-if-exists=.env src/{{project_slug}}/cli.js",
+    "test": "echo no tests written yet",
+    "lint": "eslint . --cache --max-warnings=0",
+    "lint:fix": "eslint . --fix --cache --max-warnings=0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
